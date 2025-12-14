@@ -1,0 +1,69 @@
+/* Container principal */
+.app-container {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;   /* organiza card e footer em coluna */
+  justify-content: center;
+  align-items: center;
+}
+
+/* Vídeo de fundo */
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;       
+  height: 100%;      
+  object-fit: cover; /* mantém proporção e cobre a tela */
+  z-index: -1;
+  filter: blur(4px) brightness(0.7); /* desfoque + escurecimento */
+}
+
+/* Card com os gráficos */
+.card {
+  position: relative;
+  z-index: 1;
+  background: rgb(255, 255, 255);
+  padding: 15px;
+  border-radius: 10px;
+  width: 70%;             /* ocupa menos largura */
+  max-width: 1500px;       /* limite máximo menor */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  color: white;
+}
+
+/* Título principal */
+.card h1 {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* Subtítulos Courier e Cofre */
+.card h2 {
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 28px; /* maior destaque */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.6); /* sombra leve */
+}
+
+/* Rodapé piscante */
+.footer {
+  position: fixed;       /* sempre no rodapé */
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  animation: blink 1.5s infinite; /* animação piscante */
+}
+
+/* Animação de piscar */
+@keyframes blink {
+  0%   { opacity: 1; }
+  50%  { opacity: 0; }
+  100% { opacity: 1; }
+}
